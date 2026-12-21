@@ -1,0 +1,184 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: Tahoma, Arial, sans-serif;
+  color: #fff;
+  background:
+    radial-gradient(circle at top, #493078 0%, #211735 45%, #100c1b 100%);
+}
+
+.app {
+  width: min(100% - 28px, 480px);
+  margin: auto;
+  padding: 28px 0;
+}
+
+.header {
+  text-align: center;
+  padding: 20px 10px;
+}
+
+.crown {
+  font-size: 58px;
+}
+
+.header h1 {
+  margin: 8px 0;
+  color: #ffd76b;
+  font-size: 36px;
+}
+
+.header p {
+  color: #c9b8e9;
+  letter-spacing: 5px;
+  font-size: 12px;
+}
+
+.welcome,
+.profile,
+.menu,
+.panel {
+  background: rgba(255,255,255,.08);
+  border: 1px solid rgba(255,255,255,.13);
+  border-radius: 20px;
+  padding: 20px;
+  margin-bottom: 16px;
+  box-shadow: 0 12px 30px rgba(0,0,0,.2);
+}
+
+.welcome {
+  text-align: center;
+}
+
+.welcome h2 {
+  color: #ffd76b;
+  font-size: 19px;
+}
+
+.welcome p {
+  color: #d3c9e6;
+  font-size: 13px;
+}
+
+label {
+  display: block;
+  margin-bottom: 10px;
+  color: #e8d8ff;
+}
+
+input {
+  width: 100%;
+  min-width: 0;
+  padding: 14px;
+  border: 1px solid #65518a;
+  border-radius: 12px;
+  outline: none;
+  background: #211a34;
+  color: white;
+  font-size: 15px;
+}
+
+input:focus {
+  border-color: #ffd76b;
+}
+
+button {
+  border: 0;
+  border-radius: 13px;
+  padding: 14px;
+  background: #49366c;
+  color: white;
+  font-size: 15px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: .2s;
+}
+
+button:active {
+  transform: scale(.97);
+}
+
+.primary {
+  width: 100%;
+  background: linear-gradient(135deg, #f8d77b, #d69a30);
+  color: #24162d;
+}
+
+.join {
+  display: flex;
+  gap: 9px;
+  margin-top: 12px;
+}
+
+.join input {
+  flex: 1;
+}
+
+.join button {
+  white-space: nowrap;
+}
+
+.panel {
+  text-align: center;
+}
+
+.panel h2 {
+  color: #ffd76b;
+}
+
+.room-code {
+  background: #211a34;
+  padding: 15px;
+  border-radius: 12px;
+  margin: 15px 0;
+}
+
+.room-code strong {
+  color: #ffd76b;
+  font-size: 23px;
+  letter-spacing: 3px;
+}
+
+#players {
+  margin: 15px 0;
+  text-align: right;
+}
+
+.player {
+  background: #302544;
+  padding: 12px;
+  border-radius: 10px;
+  margin: 7px 0;
+}
+
+.dice {
+  font-size: 85px;
+  margin: 20px;
+}
+
+#rollBtn,
+#finishBtn,
+#startBtn {
+  width: 100%;
+  margin: 7px 0;
+}
+
+#gameMessage,
+#roomStatus {
+  color: #d3c9e6;
+}
+
+.hidden {
+  display: none !important;
+}
+
+footer {
+  text-align: center;
+  color: #9486ac;
+  font-size: 11px;
+  padding: 20px;
+}
